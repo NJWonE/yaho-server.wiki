@@ -1,5 +1,3 @@
-# commit rules
-
 ## commit type
 
 1. feat: 새로운 기능 추가

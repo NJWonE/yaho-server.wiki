@@ -14,7 +14,7 @@
                 - exception : 도메인 관련 에러처리
             - infra : 외부 서비스 호출
                 - repository : domain에 정의된 repository 기능을 구현하기 위해 필요한 외부 접근 서비스 구현
-                - server : 외부적으로 필요한 기능들 정의 구현체
+                - service : 외부적으로 필요한 기능들 정의 구현체
         - query : 조회 관련 로직
             - controller : 조회에 관련된 컨트롤러 구현
             - dto : UI에 관련된 dto파일들
